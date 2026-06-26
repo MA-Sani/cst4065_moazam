@@ -1,0 +1,9 @@
+# CST4065 – Face Identification dependencies
+# Install with: pip install -r requirements.txt
+
+numpy>=1.24
+matplotlib>=3.7
+opencv-python>=4.8
+scikit-learn>=1.3
+scikit-image>=0.21
+deepface>=0.0.79      # Section 5 — Deep Learning (downloads model ~250 MB on first run)
